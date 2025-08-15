@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jessurum Capital — Registered Investment Advisor</title>
+  <meta name="description" content="Jessurum Capital is a Registered Investment Advisor helping families grow and protect wealth through investment advisory, family & legacy planning, and special account solutions—with ongoing client support." />
+  <link rel="canonical" href="https://www.jessurumcapital.com/" />
+
+  <!-- Favicon & Theme -->
+  <link rel="icon" href="/assets/favicon.ico" />
+  <meta name="theme-color" content="#4A9DB0" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Jessurum Capital — Registered Investment Advisor" />
+  <meta property="og:description" content="Helping families grow and protect wealth with investment advisory, family & legacy planning, and special account solutions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.jessurumcapital.com/" />
+  <meta property="og:image" content="https://www.jessurumcapital.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts & CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root{
+      --jc-teal:#4A9DB0; /* primary */
+      --jc-teal-600:#3f8a9b;
+      --jc-teal-100:#e9f4f7;
+      --jc-teal-50:#f4fafb;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji"; }
+    /* Focus ring for accessibility */
+    :focus-visible { outline: 3px solid var(--jc-teal); outline-offset: 2px; }
+    /* Reduce motion for users who prefer it */
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "Jessurum Capital",
+    "url": "https://www.jessurumcapital.com/",
+    "description": "Registered Investment Advisor helping families grow and protect wealth.",
+    "email": "mailto:kevin@jessurumcapital.com",
+    "logo": "https://www.jessurumcapital.com/assets/jessurum-logo.png"
+  }
+  </script>
+</head>
+<body class="bg-white text-neutral-900">
+  <!-- Skip link for keyboard users -->
+  <a href="#home" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white border border-neutral-300 rounded px-3 py-1">Skip to content</a>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-neutral-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group" aria-label="Jessurum Capital home">
+        <img src="assets/jessurum-logo.png" width="120" height="32" alt="Jessurum Capital" class="h-8 w-auto" loading="eager" />
+        <span class="font-semibold tracking-tight">Jessurum Capital</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm" aria-label="Primary">
+        <a href="#services" class="hover:text-[color:var(--jc-teal)]" data-nav>Services</a>
+        <a href="#about" class="hover:text-[color:var(--jc-teal)]" data-nav>About</a>
+        <a href="#contact" class="hover:text-[color:var(--jc-teal)]" data-nav>Contact</a>
+        <a href="#contact" class="inline-flex items-center rounded-xl border border-neutral-300 px-3 py-1.5 hover:border-[color:var(--jc-teal)] hover:text-[color:var(--jc-teal)] transition">Schedule a Call</a>
+      </nav>
+      <button id="menu-button" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-neutral-300" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle menu">
+        <!-- hamburger -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="md:hidden hidden border-t border-neutral-200" role="dialog" aria-label="Mobile">
+      <div class="px-4 py-3 space-y-2">
+        <a href="#services" class="block" data-nav>Services</a>
+        <a href="#about" class="block" data-nav>About</a>
+        <a href="#contact" class="block" data-nav>Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+      <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+        <div>
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight">
+            Clarity, confidence, and a plan—<span class="text-[color:var(--jc-teal)]">built around your life</span>.
+          </h1>
+          <p class="mt-5 text-neutral-600 max-w-xl">
+            Jessurum Capital is a Registered Investment Advisor helping families grow and protect wealth through thoughtful, tax-efficient investment management, family & legacy planning, and specialized account solutions.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#contact" class="inline-flex items-center rounded-xl bg-[color:var(--jc-teal)] text-white px-5 py-3 font-medium shadow-sm hover:bg-[color:var(--jc-teal-600)] transition">Start the Conversation</a>
+            <a href="#services" class="inline-flex items-center rounded-xl border border-neutral-300 px-5 py-3 font-medium hover:border-[color:var(--jc-teal)] hover:text-[color:var(--jc-teal)] transition">Explore Services</a>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Hero image -->
+          <img src="assets/jcap-website-visual-1.png" alt="Family on beach at sunset" class="w-full h-auto rounded-3xl border border-neutral-200 object-cover" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-[color:var(--jc-teal-50)] py-16 md:py-24 border-y border-neutral-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <h2 class="text-2xl md:text-3xl font-semibold">Services</h2>
+        <a href="#contact" class="hidden md:inline-flex items-center text-sm font-medium text-[color:var(--jc-teal)] hover:underline">Have a question? Contact us →</a>
+      </div>
+
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="group rounded-2xl bg-white border border-neutral-200 p-6 hover:shadow-sm transition">
+          <div class="h-10 w-10 rounded-lg bg-[color:var(--jc-teal-100)] flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="text-[color:var(--jc-teal)]" aria-hidden="true"><path d="M3 12h4v8H3zM10 4h4v16h-4zM17 9h4v11h-4z" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="font-semibold">Investment Advisory Services</h3>
+          <p class="mt-2 text-sm text-neutral-600">Customized portfolios, disciplined rebalancing, and tax-aware implementation aligned to your goals.</p>
+          <details class="mt-3 text-sm open:mb-1">
+            <summary class="cursor-pointer text-[color:var(--jc-teal)]">More detail</summary>
+            <ul class="mt-2 list-disc pl-5 space-y-1 text-neutral-700">
+              <li>Goals- and risk-based allocation</li>
+              <li>Tax-loss harvesting & asset location</li>
+              <li>Public markets, ETFs, and select alternatives</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="group rounded-2xl bg-white border border-neutral-200 p-6 hover:shadow-sm transition">
+          <div class="h-10 w-10 rounded-lg bg-[color:var(--jc-teal-100)] flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="text-[color:var(--jc-teal)]" aria-hidden="true"><path d="M4 7h16M6 7v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7M9 11h6M9 15h6" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="font-semibold">Family & Legacy Planning</h3>
+          <p class="mt-2 text-sm text-neutral-600">Coordinated strategies for estate, trust, education, and charitable goals across generations.</p>
+          <details class="mt-3 text-sm">
+            <summary class="cursor-pointer text-[color:var(--jc-teal)]">More detail</summary>
+            <ul class="mt-2 list-disc pl-5 space-y-1 text-neutral-700">
+              <li>Trust & beneficiary coordination</li>
+              <li>Education funding plans</li>
+              <li>Philanthropy and donor-advised funds</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="group rounded-2xl bg-white border border-neutral-200 p-6 hover:shadow-sm transition">
+          <div class="h-10 w-10 rounded-lg bg-[color:var(--jc-teal-100)] flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="text-[color:var(--jc-teal)]" aria-hidden="true"><path d="M4 8h16v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8zm5-3h6a1 1 0 0 1 1 1v2H8V6a1 1 0 0 1 1-1z" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="font-semibold">Special Account Solutions</h3>
+          <p class="mt-2 text-sm text-neutral-600">IRAs, 529s, custodial and other specialized accounts tailored to your needs.</p>
+          <details class="mt-3 text-sm">
+            <summary class="cursor-pointer text-[color:var(--jc-teal)]">More detail</summary>
+            <ul class="mt-2 list-disc pl-5 space-y-1 text-neutral-700">
+              <li>Retirement and rollover guidance</li>
+              <li>Education & custodial accounts</li>
+              <li>Account consolidation & simplification</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="group rounded-2xl bg-white border border-neutral-200 p-6 hover:shadow-sm transition">
+          <div class="h-10 w-10 rounded-lg bg-[color:var(--jc-teal-100)] flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="text-[color:var(--jc-teal)]" aria-hidden="true"><path d="M12 6a6 6 0 0 0-6 6v5a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-5a6 6 0 0 0-6-6zm0 0V4m-3 12h6" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="font-semibold">Ongoing Client Support</h3>
+          <p class="mt-2 text-sm text-neutral-600">Clear communication, proactive check-ins, and access when you need it.</p>
+          <details class="mt-3 text-sm">
+            <summary class="cursor-pointer text-[color:var(--jc-teal)]">More detail</summary>
+            <ul class="mt-2 list-disc pl-5 space-y-1 text-neutral-700">
+              <li>Regular reviews & reporting</li>
+              <li>Dedicated email access</li>
+              <li>Coordination with your CPA/attorney</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid md:grid-cols-5 gap-10 md:gap-16 items-center">
+      <div class="md:col-span-2 order-2 md:order-1">
+        <img src="assets/kevin-headshot.jpg" width="800" height="1000" alt="Kevin Jessurum, Founder of Jessurum Capital" class="w-full h-auto rounded-3xl border border-neutral-200 object-cover" loading="lazy" />
+      </div>
+      <div class="md:col-span-3 order-1 md:order-2">
+        <h2 class="text-2xl md:text-3xl font-semibold">About</h2>
+        <p class="mt-4 text-neutral-700">I'm Kevin Jessurum, CFA — Founder & Advisor. My passion is helping people make confident financial decisions—guiding them toward their goals while simplifying their financial lives.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-3 text-sm text-neutral-700">
+          <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[color:var(--jc-teal)]" aria-hidden="true"></span><span>Fiduciary, fee-only advice</span></li>
+          <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[color:var(--jc-teal)]" aria-hidden="true"></span><span>Years of investment & planning experience</span></li>
+          <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[color:var(--jc-teal)]" aria-hidden="true"></span><span>Work with families, professionals, and business owners</span></li>
+          <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[color:var(--jc-teal)]" aria-hidden="true"></span><span>Collaborate with estate and tax partners</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 md:py-24 bg-[color:var(--jc-teal-50)] border-t border-neutral-200">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl md:text-3xl font-semibold">Contact Us</h2>
+
+      <!-- Netlify-ready form with redirect to show success message on same page -->
+      <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/?success=true" class="mt-8 grid gap-4 bg-white p-6 rounded-2xl border border-neutral-200" accept-charset="UTF-8" autocomplete="on">
+        <input type="hidden" name="form-name" value="contact" />
+        <input type="hidden" name="subject" value="New inquiry from jessurumcapital.com" />
+        <p class="hidden">
+          <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="name" class="block text-sm font-medium">Name</label>
+            <input id="name" name="name" type="text" required autocomplete="name" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus:outline-none" />
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus:outline-none" />
+          </div>
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium">How can we help?</label>
+          <textarea id="message" name="message" rows="6" required class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus:outline-none"></textarea>
+        </div>
+        <div class="flex items-center justify-between">
+          <p class="text-xs text-neutral-500">By submitting, you agree to be contacted by Jessurum Capital.</p>
+          <button id="submitBtn" type="submit" class="inline-flex items-center rounded-xl bg-[color:var(--jc-teal)] text-white px-5 py-2.5 font-medium shadow-sm hover:bg-[color:var(--jc-teal-600)] transition">Send</button>
+        </div>
+        <p id="form-success" class="hidden text-sm text-green-700 bg-green-50 border border-green-200 rounded-lg p-3">Thanks! Your message has been sent.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-neutral-600">
+      <p>© <span id="year"></span> Jessurum Capital. All rights reserved.</p>
+      <div class="flex items-center gap-6">
+        <a href="assets/firm-brochure.pdf" class="hover:text-[color:var(--jc-teal)]" target="_blank" rel="noopener">Firm Brochure</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year stamp
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle with proper aria-expanded
+    const menuBtn = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn?.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    // Close mobile menu when navigating
+    mobileMenu?.querySelectorAll('[data-nav]')?.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Mark current section in desktop nav (simple in-page observer)
+    const navLinks = document.querySelectorAll('nav [data-nav]');
+    const sections = ['services','about','contact'].map(id => document.getElementById(id));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const id = entry.target.id;
+        const link = [...navLinks].find(a => a.getAttribute('href') === `#${id}`);
+        if (link) {
+          if (entry.isIntersecting) {
+            link.setAttribute('aria-current', 'true');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    sections.forEach(s => s && observer.observe(s));
+
+    // Netlify success message on same page
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('success') === 'true') {
+      const msg = document.getElementById('form-success');
+      if (msg) msg.classList.remove('hidden');
+      // Optional: prevent repeat on refresh
+      if (window.history.replaceState) {
+        const url = new URL(window.location);
+        url.searchParams.delete('success');
+        window.history.replaceState({}, '', url);
+      }
+    }
+
+    // Disable submit button on submit to avoid double posts
+    const form = document.querySelector('form[name="contact"]');
+    const submitBtn = document.getElementById('submitBtn');
+    form?.addEventListener('submit', () => { submitBtn?.setAttribute('disabled', 'true'); });
+  </script>
+</body>
+</html>
